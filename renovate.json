@@ -4,7 +4,10 @@
   "extends": [
     "config:recommended"
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
+  "automerge": false,
   "prConcurrentLimit": 5,
   "prHourlyLimit": 2,
   "timezone": "Asia/Kolkata",
@@ -15,13 +18,6 @@
     "dependencies"
   ],
   "packageRules": [
-    {
-      "description": "Automatically merge patch updates",
-      "matchUpdateTypes": [
-        "patch"
-      ],
-      "automerge": false
-    },
     {
       "description": "Group minor and patch updates",
       "matchUpdateTypes": [
